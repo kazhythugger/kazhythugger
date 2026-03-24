@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rustam Kazhykhan — Резюме</title>
+  <style>
+    :root {
+      --bg-gradient: linear-gradient(135deg, #667eea, #764ba2, #ff758c);
+      --card-bg: rgba(255, 255, 255, 0.14);
+      --card-border: rgba(255, 255, 255, 0.28);
+      --text-primary: #f9f9ff;
+      --text-secondary: #ececff;
+      --shadow: 0 20px 45px rgba(16, 12, 35, 0.35);
+      --radius-main: 22px;
+      --radius-section: 16px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html,
+    body {
+      margin: 0;
+      min-height: 100%;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+      background: var(--bg-gradient);
+      color: var(--text-primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      line-height: 1.55;
+      letter-spacing: 0.01em;
+    }
+
+    .resume {
+      width: min(940px, 100%);
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: var(--radius-main);
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      padding: clamp(18px, 3.2vw, 36px);
+      animation: pageFadeIn 0.9s ease-out both;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .resume:hover {
+      transform: translateY(-4px) scale(1.006);
+      box-shadow: 0 24px 50px rgba(16, 12, 35, 0.4);
+    }
+
+    .header {
+      padding: 18px;
+      border-radius: var(--radius-section);
+      background: rgba(255, 255, 255, 0.1);
+      margin-bottom: 16px;
+      transition: transform 0.25s ease, background-color 0.25s ease;
+    }
+
+    .header:hover {
+      transform: translateY(-2px) scale(1.01);
+      background: rgba(255, 255, 255, 0.15);
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2rem, 4.4vw, 3.2rem);
+      font-weight: 800;
+      line-height: 1.08;
+      text-wrap: balance;
+    }
+
+    .subtitle {
+      margin-top: 8px;
+      font-size: clamp(0.95rem, 2vw, 1.12rem);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--text-secondary);
+    }
+
+    .contacts {
+      margin-top: 12px;
+      color: var(--text-secondary);
+      font-size: clamp(0.92rem, 1.8vw, 1rem);
+      white-space: pre-line;
+    }
+
+    .sections {
+      display: grid;
+      gap: 12px;
+    }
+
+    .section {
+      padding: 16px 18px;
+      border-radius: var(--radius-section);
+      background: rgba(255, 255, 255, 0.09);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      transition: transform 0.25s ease, background-color 0.25s ease, border-color 0.25s ease;
+    }
+
+    .section:hover {
+      transform: translateY(-3px) scale(1.01);
+      background: rgba(255, 255, 255, 0.14);
+      border-color: rgba(255, 255, 255, 0.33);
+    }
+
+    .section-title {
+      margin: 0 0 10px;
+      font-size: 0.92rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.11em;
+      color: #ffffff;
+    }
+
+    .section-content {
+      margin: 0;
+      white-space: pre-line;
+      color: var(--text-secondary);
+    }
+
+    .portfolio-link {
+      color: #ffffff;
+      text-decoration: none;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.6);
+      transition: opacity 0.25s ease, border-color 0.25s ease;
+    }
+
+    .portfolio-link:hover {
+      opacity: 0.82;
+      border-color: rgba(255, 255, 255, 0.95);
+    }
+
+    @keyframes pageFadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(12px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (max-width: 720px) {
+      body {
+        padding: 16px;
+      }
+
+      .resume {
+        border-radius: 18px;
+        padding: 16px;
+      }
+
+      .header,
+      .section {
+        padding: 14px;
+      }
+
+      .subtitle,
+      .section-title {
+        letter-spacing: 0.08em;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .resume,
+      .header,
+      .section {
+        animation: none;
+        transition: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="resume">
+    <header class="header">
+      <h1>Rustam Kazhykhan</h1>
+      <div class="subtitle">ГРАФИЧЕСКИЙ ДИЗАЙНЕР</div>
+      <p class="contacts">Алматы, 050060
++77023023441
+ne.flexxy@mail.ru</p>
+    </header>
+
+    <section class="sections">
+      <article class="section">
+        <h2 class="section-title">ОБО МНЕ</h2>
+        <p class="section-content">Мотивированный специалист, проживающий в Алматы, открыт к релокации и
+командировкам. Стремлюсь развивать навыки и вносить вклад в развитие
+компании.</p>
+      </article>
+
+      <article class="section">
+        <h2 class="section-title">ОПЫТ РАБОТЫ</h2>
+        <p class="section-content">concerts.kz / concerts.prod | Алматы | 2024 – 2025
+Графический дизайнер
+Разработка визуальных концепций, создание макетов, ведение соцсетей.
+
+manekentours | Алматы | апр. 2023 – авг. 2023
+Менеджер
+
+manekentours | 2026
+Графический дизайнер</p>
+      </article>
+
+      <article class="section">
+        <h2 class="section-title">СТАЖИРОВКА</h2>
+        <p class="section-content">Air Astana | Алматы | нояб. 2025 – дек. 2025
+Графический дизайнер
+Создание макетов для веба и соцсетей.</p>
+      </article>
+
+      <article class="section">
+        <h2 class="section-title">ОБРАЗОВАНИЕ</h2>
+        <p class="section-content">Almaty Management University | Алматы
+Несколько лет обучения (без диплома)</p>
+      </article>
+
+      <article class="section">
+        <h2 class="section-title">НАВЫКИ</h2>
+        <p class="section-content">Коммуникабельность, Работа в команде, Организованность, Ответственность,
+Пунктуальность, Адаптивность</p>
+      </article>
+
+      <article class="section">
+        <h2 class="section-title">ЯЗЫКИ</h2>
+        <p class="section-content">Русский, Казахский</p>
+      </article>
+
+      <article class="section">
+        <h2 class="section-title">ЛИЧНЫЕ ДАННЫЕ</h2>
+        <p class="section-content">Национальность: Казах
+Дата рождения: 23.01.2006</p>
+      </article>
+
+      <article class="section">
+        <h2 class="section-title">Мое портфолио behance</h2>
+        <p class="section-content"><a class="portfolio-link" href="https://www.behance.net/gallery/208765851/POSTERSafishi" target="_blank" rel="noopener noreferrer">https://www.behance.net/gallery/208765851/POSTERSafishi</a></p>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
